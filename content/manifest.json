@@ -1,0 +1,80 @@
+{
+  "exportedAt": "2026-12-09T20:09:54.075Z",
+  "items": [
+    {
+      "attachments": [],
+      "id": "98645",
+      "outcome": "exported",
+      "path": "content/ACC/98645-routing-r20261209200905.md",
+      "placeholders": [],
+      "space": "ACC",
+      "title": "Routing r20261209200905",
+      "type": "page",
+      "version": 1
+    },
+    {
+      "attachments": [],
+      "id": "131167",
+      "outcome": "exported",
+      "path": "content/ACC/131167-depots-r20261209200905.md",
+      "placeholders": [],
+      "space": "ACC",
+      "title": "Depots r20261209200905",
+      "type": "page",
+      "version": 1
+    },
+    {
+      "attachments": [],
+      "id": "458901",
+      "outcome": "exported",
+      "path": "content/ACC/458901-fleet-handbook-r20261209200905.md",
+      "placeholders": [],
+      "space": "ACC",
+      "title": "Fleet handbook r20261209200905",
+      "type": "page",
+      "version": 1
+    },
+    {
+      "attachments": [],
+      "id": "458930",
+      "outcome": "exported",
+      "path": "content/ACC/458930-dispatch-r20261209200905.md",
+      "placeholders": [
+        {
+          "line": 17,
+          "macro": "jira"
+        }
+      ],
+      "space": "ACC",
+      "title": "Dispatch r20261209200905",
+      "type": "page",
+      "version": 1
+    }
+  ],
+  "schemaVersion": 1,
+  "selection": {
+    "itemCount": 4,
+    "rules": [
+      "root:458901"
+    ]
+  },
+  "totals": {
+    "attachmentsCopied": 0,
+    "attachmentsSkipped": 0,
+    "blogPosts": {
+      "exported": 0,
+      "selected": 0
+    },
+    "comments": 0,
+    "excluded": 0,
+    "exported": 4,
+    "failed": 0,
+    "pages": {
+      "exported": 4,
+      "selected": 4
+    },
+    "placeholders": 1,
+    "selected": 4,
+    "unsupported": 0
+  }
+}
